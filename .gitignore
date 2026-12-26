@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.DS_Store
+generated/
+font-bank.json
+*.ttf
+*.otf
